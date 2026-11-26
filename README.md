@@ -1,13 +1,5 @@
 ## Orbital Period Evolution and Structure of Four Interacting Eclipsing Binaries
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
-![Astropy](https://img.shields.io/badge/Astropy-8C369B)
-![PHOEBE](https://img.shields.io/badge/PHOEBE-2-34495E)
-![Grade](https://img.shields.io/badge/Project_Grade-A-success)
-
 **Final Year Research Project | BSc Physics with Astronomy & Space Science | University College Dublin | 2025–2026**
 
 ## Project Overview
